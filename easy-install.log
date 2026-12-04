@@ -1,0 +1,9 @@
+2026-12-04 11:52:41,055 - INFO - Running Production Setup
+2026-12-04 11:52:49,888 - INFO - Docker Compose file generated at ~/learning_prod_setup-compose.yml
+2026-12-04 11:52:50,251 - ERROR - Bench site creation failed for theunfinished.space
+Traceback (most recent call last):
+  File "/home/c817/Documents/Works/Personal/frappy-lms/easy-install.py", line 644, in create_site
+    subprocess.run(
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['docker', 'compose', '-p', 'learning_prod_setup', 'exec', 'backend', 'bench', 'new-site', '--no-mariadb-socket', '--db-root-password=9ff0849f6', '--admin-password=687adab520cb', '--install-app', 'lms', 'theunfinished.space']' returned non-zero exit status 1.
